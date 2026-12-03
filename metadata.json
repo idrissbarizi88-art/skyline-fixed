@@ -1,0 +1,6 @@
+{
+  "name": "Skyline Rhythm Ride",
+  "description": "Ride a glowing 3D coaster ribbon high above the world and tap each 3D key on the beat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

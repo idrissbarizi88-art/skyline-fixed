@@ -1,0 +1,9 @@
+
+---------------------exercises algho + stack + linked list---------------
+https://www.w3resource.com/cpp-exercises/basic-algorithm/index.php
+
+----------------- exercises to understand whole the possiblities ---------------
+
+https://pynative.com/cpp-function-exercises/
+
+
